@@ -1,4 +1,7 @@
-# Configure IDP - ID-porten
+# Configure IDPorten as idP
+
+> **NOTE:**
+> Only relevant for customer who bring their own idP contract/partner.
 
 | Settings | Value |
 |-|-|

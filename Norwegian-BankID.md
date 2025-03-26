@@ -1,4 +1,7 @@
-# Configure IDP -BankID
+# Configure BankID as idP
+
+> **NOTE:**
+> Only relevant for customer who bring their own idP contract/partner.
 
 ## What you'll need to configure BankID app registration
 
