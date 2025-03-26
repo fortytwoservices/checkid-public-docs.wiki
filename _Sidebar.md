@@ -3,10 +3,10 @@
 ## Overview
 
 - [Home](home)
-- [Getting Started](getting-started)
+- [Getting Started](Getting-Started)
 
 ### Identity Providers
 
-- [Norwegian BankID](norwegian-bankid)
-- [IDPorten](idporten)
-- [Danish MitID](mitid-denmark)
+- [Norwegian BankID](Norwegian-BankID)
+- [IDPorten](IDPorten)
+- [Danish MitID](Danish-MitID)
