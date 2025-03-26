@@ -3,9 +3,9 @@
 ## Overview
 
 - [Home](Home)
-- [Getting Started](getting-started)
+- [Getting Started](Getting Started)
 
 ### Identity Providers
 
-- [Norwegian BankID](configure-idps/norwegianbankid)
-- [IDPorten](configure-idps/idporten)
+- [Norwegian BankID](Norwegian BankID)
+- [IDPorten](IDPorten)
