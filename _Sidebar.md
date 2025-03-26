@@ -15,3 +15,4 @@
 
 - [User Journey Example](User-Journey-Example)
 - [Custom Domain Setup](Custom-Domain-Setup)
+- [Custom Branding](Custom-Branding)
