@@ -11,8 +11,6 @@ Instead of relying on temporary passwords, manual user setup, and IT bottlenecks
 
 Once verified, users are automatically provisioned with access to their Microsoft Entra ID (Azure AD) account — fast, secure, and fully compliant.
 
----
-
 ## Key Benefits
 
 - Zero IT stress: No need to manually create users or distribute temporary passwords.
@@ -20,8 +18,6 @@ Once verified, users are automatically provisioned with access to their Microsof
 - Secure by design: Built on Microsoft Entra ID and follows Zero Trust principles.
 - Quick to implement: We deploy directly in your Azure environment.
 - Fully Norwegian (for now): With plans for broader Nordic ID support.
-
----
 
 ## How It Works
 
@@ -31,8 +27,6 @@ Once verified, users are automatically provisioned with access to their Microsof
    - Connects to your Microsoft Entra ID tenant
    - Creates a Temporary Access Pass (TAP)
    - Provides the user with credentials to access their account and enroll their device
-
----
 
 ## Pilot Program
 

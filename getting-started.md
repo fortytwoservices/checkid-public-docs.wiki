@@ -4,8 +4,6 @@
 
 To allow CheckID to function correctly, you'll need to configure a few settings in Microsoft Entra ID.
 
----
-
 ## Step 1 – Consent to the CheckID Application
 
 As a **Global Administrator**, you need to provide tenant-wide admin consent for the CheckID app.
@@ -22,8 +20,6 @@ Visit the following URL to review and approve the necessary permissions:
 |------------|------------------|
 | **User.Read.All** | Allows CheckID to locate and read user account details in your tenant |
 | **UserAuthenticationMethod.ReadWrite.All** | Allows CheckID to create a Temporary Access Pass (TAP) for users |
-
----
 
 ## Step 2 – Grant Access to Custom Security Attributes (Optional)
 
