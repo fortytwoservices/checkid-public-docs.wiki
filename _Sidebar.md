@@ -1,11 +1,12 @@
-# 📚 Documentation
+# CheckID Documentation
 
 ## Overview
 
-- [Home](Home)
-- [Getting Started](Getting_Started)
+- [Home](home)
+- [Getting Started](getting-started)
 
 ### Identity Providers
 
-- [Norwegian BankID](Norwegian_BankID)
-- [IDPorten](IDPorten)
+- [Norwegian BankID](norwegian-bankid)
+- [IDPorten](idporten)
+- [Danish MitID](mitid-denmark)

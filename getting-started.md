@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Configure Consent and Entra ID Settings
 
 To allow CheckID to function correctly, you'll need to configure a few settings in Microsoft Entra ID.
