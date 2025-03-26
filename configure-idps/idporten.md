@@ -3,10 +3,10 @@
 | Settings | Value |
 |-|-|
 | Application type | Browser |
-| Redirect uri | https://api.checkid.no/api/authcallback |
-| Logout uri | https://api.checkid.no/api/logout |
+| Redirect uri | <https://api.checkid.no/api/authcallback> |
+| Logout uri | <https://api.checkid.no/api/logout> |
 
-## What we need back from you:
+## What we need back from you
 
 - Client id
 
