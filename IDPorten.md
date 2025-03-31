@@ -6,7 +6,7 @@
 | Settings | Value |
 |-|-|
 | Application type | Browser |
-| Redirect uri | <https://api.checkid.no/api/authcallback> |
+| Redirect uri | <https://CUSTOMERNAME.checkid.no/callback.html> |
 | Logout uri | <https://api.checkid.no/api/logout> |
 
 ## What we need back from you
